@@ -1,0 +1,21 @@
+.banner {
+  background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url("../../images/rolex.png");
+  background-size: cover;
+  background-position: center;
+  padding: 150px 0;
+  color: white;
+  text-align: center;
+}
+
+.banner h1 {
+  font-size: 60px;
+  margin: 0;
+  text-shadow: 1px 1px 3px rgba(0,0,0,0.2);
+}
+
+.banner p {
+  font-size: 25px;
+  font-weight: lighter;
+  opacity: 0.9;
+  margin-bottom: 30px;
+}
